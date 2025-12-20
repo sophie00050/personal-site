@@ -1,0 +1,67 @@
+Css
+  body {
+    fond-family:Arial,sans-serif;
+    margin:0;
+	background-image:url("paper.gif");
+	
+	}
+	
+  header{
+    background-color:grey;
+    color:white;
+    padding:30px;
+    text-align:center;
+    }
+  cection{
+    padding:40px;
+    max-width:80px;
+    margin:auto;
+    }
+  h2{
+    color:#222;
+   }
+  ul{
+    list-style:square;
+   }
+   img{
+	   border:1px solid #ddd;
+	   border-radius:4px;
+	   padding:5px;
+	   width:150px;
+   }
+   nav{
+	   background-color:pink!
+	   important;
+	   height:60px;
+   }
+   .menou{
+	   list-style:none;
+	   display:flex;
+	   justify-content:center;
+	   gap:30px;
+	   margin:10px;
+	   padding:10;
+   }
+   .menou a{
+	   color:white;
+	   text-decoration:none;
+	   font-size:18px;
+   }
+   {
+      <img src="foto.jpg"alt=""
+   style="width:150px">
+
+   }
+  button{
+background-color:pink;
+border:none;
+color white;
+padding:15px 32px;
+  text-aligin:center;
+  }	  
+  footer{
+    background-color:#222;
+    color:white;
+ 	text-align:center;
+	padding:20px;
+	}
